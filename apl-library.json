@@ -1,0 +1,18 @@
+{
+  "name": "github",
+  "version": "1.0.0",
+  "title": "مكتبة github للغة APL",
+  "description": "واجهة غيت هب. كلمات عربية للغة APL تلف حزمة github.",
+  "entry": "github_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pygithub"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "github"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-github"
+}
